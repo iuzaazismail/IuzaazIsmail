@@ -1,6 +1,8 @@
+<p align="center">
+  <img src="./banner.svg" alt="Iuzaaz Ismail — Learning. Building. Creating." width="100%">
+</p>
 
-# Hi, I'm Iuzaaz.
-
+## About Me
 Computer Science undergraduate based in the Maldives, with an interest in software development, artificial intelligence and machine learning.
 
 ## Currently
