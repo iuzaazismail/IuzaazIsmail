@@ -56,6 +56,8 @@ Computer Science undergraduate based in the Maldives, with an interest in softwa
 
 I'm also a crochet artist and entrepreneur. I enjoy combining creativity, technology and problem-solving to bring ideas to life.
 
+
+
 ## Connect with Me
 
-[LinkedIn](https://www.linkedin.com/in/iuzaazismail)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-123952?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/iuzaazismail)
