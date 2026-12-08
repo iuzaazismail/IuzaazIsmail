@@ -1,16 +1,28 @@
-## Hi there 👋
 
-<!--
-**iuzaazismail/IuzaazIsmail** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Iuzaaz.
 
-Here are some ideas to get you started:
+Computer Science undergraduate based in the Maldives, with an interest in software development, artificial intelligence and machine learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently
+
+- Building web applications and developing my technical skills
+- Exploring open-source development
+- Participating in hackathons and developer communities
+
+## Technologies & Tools
+
+**Languages:** Python, JavaScript, HTML, CSS
+
+**Frameworks:** Django
+
+**Databases:** SQLite
+
+**Tools:** Git, GitHub
+
+## Beyond the Code
+
+I'm also a crochet artist and entrepreneur. I enjoy combining creativity, technology and problem-solving to bring ideas to life.
+
+## Connect with Me
+
+[LinkedIn](https://www.linkedin.com/in/iuzaazismail)
